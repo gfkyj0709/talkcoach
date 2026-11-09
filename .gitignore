@@ -1,0 +1,21 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+
+# Signing material (never commit keystores or their passwords)
+*.jks
+*.keystore
+keystore.properties
+keystore.properties.*
+
+# Build outputs
+*.apk
+*.aab
+app/build/
+app/release/
+
+# Room schema export is kept in the repository (app/schemas)
